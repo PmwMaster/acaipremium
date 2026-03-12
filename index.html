@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Açaí Premium | A Experiência Amazônica Definitiva</title>
+    <meta name="description"
+        content="Descubra o açaí mais puro e intenso. 100% orgânico, colhido de forma sustentável e entregue fresco na sua porta. Peça agora!">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Açaí Premium | Puro e Intenso">
+    <meta property="og:description" content="O melhor açaí da região, 100% natural e com entrega expressa.">
+    <meta property="og:image" content="imagens/og-image.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-primary text-white overflow-hidden">
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="loader-logo">Açaí<span class="premium"
+                style="color: var(--accent-color); text-shadow: 0 0 15px rgba(163,255,0,0.3);">Premium</span></div>
+        <div class="loader-bar-bg">
+            <div class="loader-bar-fill" id="loaderBar"></div>
+        </div>
+    </div>
+
+    <!-- Background Animado Fixo -->
+    <div class="hero-bg-animation"></div>
+    <div class="hero-bg-overlay"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text">Açaí<span class="premium">Premium</span></span>
+            </div>
+
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#flavors">Menu</a></li>
+                    <li><a href="#benefits">Benefícios</a></li>
+                    <li><a href="#testimonials">Feedback</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary nav-cta">Pedir Agora</a>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SEÇÃO: HERO -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="headline reveal">Puro. Intenso. <span class="highlight">Açaí.</span></h1>
+                    <p class="subheadline reveal">A experiência definitiva da Amazônia, agora redefinida para o seu
+                        paladar.</p>
+
+                    <!-- Badges de Confiança -->
+                    <div class="trust-badges reveal" style="transition-delay: 0.4s;">
+                        <div class="trust-badge">
+                            <i data-lucide="star"></i>
+                            <span><strong>4.9</strong> de 5 estrelas</span>
+                        </div>
+                        <div class="trust-badge">
+                            <i data-lucide="package-check"></i>
+                            <span><strong>+3.200</strong> pedidos entregues</span>
+                        </div>
+                        <div class="trust-badge">
+                            <i data-lucide="timer"></i>
+                            <span>Entrega em <strong>25min</strong></span>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta reveal" style="transition-delay: 0.6s;">
+                        <a href="#flavors" class="btn btn-primary btn-large">Ver Sabores</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: CARROSSEL 3D DE SABORES -->
+        <section class="section flavors-3d" id="flavors">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Escolha seu <span class="highlight">Favorito</span></h2>
+                    <p>Deslize para explorar a intensidade de cada combinação única.</p>
+                </div>
+
+                <div class="carousel-3d-container">
+                    <div class="carousel-3d-viewport">
+                        <!-- Zonas de clique invisíveis para navegação -->
+                        <div class="carousel-nav">
+                            <button class="carousel-nav-btn" id="prevBtn" aria-label="Sabor anterior"></button>
+                            <button class="carousel-nav-btn" id="nextBtn" aria-label="Próximo sabor"></button>
+                        </div>
+
+                        <div class="carousel-3d-track" id="carouselTrack">
+                            <div class="carousel-item" data-index="0" data-name="Açaí Original" data-price="18,90"
+                                data-desc="A essência pura da Amazônia em sua forma mais autêntica e cremosa.">
+                                <img src="img-acai/1.png" alt="Açaí Original">
+                            </div>
+                            <div class="carousel-item" data-index="1" data-name="Açaí Fit" data-price="22,50"
+                                data-desc="O equilíbrio perfeito entre energia natural e a leveza das frutas selecionadas.">
+                                <img src="img-acai/2.png" alt="Açaí Fit">
+                            </div>
+                            <div class="carousel-item" data-index="2" data-name="Açaí Tropical" data-price="24,90"
+                                data-desc="Uma jornada refrescante com o toque vibrante das melhores frutas da estação.">
+                                <img src="img-acai/3.png" alt="Açaí Tropical">
+                            </div>
+                            <div class="carousel-item" data-index="3" data-name="Açaí Supremo" data-price="28,90"
+                                data-desc="A celebração máxima do sabor, combinando texturas e intensidades inigualáveis.">
+                                <img src="img-acai/4.png" alt="Açaí Supremo">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flavor-info">
+                        <p id="currentFlavorDesc">A essência pura da Amazônia em sua forma mais autêntica e cremosa.</p>
+                        <h3 id="currentFlavorName">Açaí Original</h3>
+                        <div class="price-container">
+                            <span class="price-symbol">R$</span>
+                            <span id="currentFlavorPrice">18,90</span>
+                        </div>
+                        <a href="#" id="orderButton" target="_blank" class="btn-order">PEDIR ESTE <i
+                                data-lucide="shopping-cart"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: BENEFÍCIOS -->
+        <section class="section benefits" id="benefits">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Por que <span class="highlight">nos escolher?</span></h2>
+                    <p style="color: var(--text-muted); max-width: 500px; margin: 0 auto;">Qualidade que você sente
+                        desde o primeiro contato até a última colherada.</p>
+                </div>
+                <div class="benefits-grid reveal">
+                    <div class="benefit-card">
+                        <div class="benefit-icon"><i data-lucide="leaf"></i></div>
+                        <h4>100% Orgânico</h4>
+                        <p>Cultivado de forma sustentável na bacia amazônica, sem aditivos ou conservantes.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"><i data-lucide="zap"></i></div>
+                        <h4>Energia Pura</h4>
+                        <p>Combustível natural para o seu corpo e mente. Rico em nutrientes e antioxidantes.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"><i data-lucide="truck"></i></div>
+                        <h4>Delivery Veloz</h4>
+                        <p>Seu açaí perfeito em até 25 minutos na sua porta, sempre na temperatura ideal.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"><i data-lucide="award"></i></div>
+                        <h4>Premiado em 2024</h4>
+                        <p>Eleito o melhor açaí premium da cidade por 3 anos consecutivos por nossos clientes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: DEPOIMENTOS -->
+        <section class="section testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">O que dizem os <span class="highlight">Nossos Fãs</span></h2>
+                    <p style="color: var(--text-muted);">Mais de 3.200 clientes satisfeitos e apaixonados.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal delay-1">
+                        <div class="stars"><i data-lucide="star" style="fill: currentColor;"></i><i data-lucide="star"
+                                style="fill: currentColor;"></i><i data-lucide="star" style="fill: currentColor;"></i><i
+                                data-lucide="star" style="fill: currentColor;"></i><i data-lucide="star"
+                                style="fill: currentColor;"></i></div>
+                        <p class="testimonial-text">"Simplesmente o melhor açaí que já comi. A textura é indescritível e
+                            a entrega é sempre pontual!"</p>
+                        <div class="user-info">
+                            <div class="avatar">MS</div>
+                            <div>
+                                <h4 style="font-weight: 800;">Mariana Silva</h4>
+                                <span
+                                    style="color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">Cliente
+                                    VIP · São Paulo</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal delay-2">
+                        <div class="stars"><i data-lucide="star" style="fill: currentColor;"></i><i data-lucide="star"
+                                style="fill: currentColor;"></i><i data-lucide="star" style="fill: currentColor;"></i><i
+                                data-lucide="star" style="fill: currentColor;"></i><i data-lucide="star"
+                                style="fill: currentColor;"></i></div>
+                        <p class="testimonial-text">"Entrega super rápida e o açaí chega perfeitamente gelado. Peço toda
+                            semana sem falta!"</p>
+                        <div class="user-info">
+                            <div class="avatar">RS</div>
+                            <div>
+                                <h4 style="font-weight: 800;">Ricardo Souza</h4>
+                                <span
+                                    style="color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">Entusiasta
+                                    · Campinas</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal delay-3">
+                        <div class="stars"><i data-lucide="star" style="fill: currentColor;"></i><i data-lucide="star"
+                                style="fill: currentColor;"></i><i data-lucide="star" style="fill: currentColor;"></i><i
+                                data-lucide="star" style="fill: currentColor;"></i><i data-lucide="star"
+                                style="fill: currentColor;"></i></div>
+                        <p class="testimonial-text">"O Açaí Tropical mudou minha vida. É refrescante, saudável e com um
+                            visual que parece de restaurante gourmet!"</p>
+                        <div class="user-info">
+                            <div class="avatar">LC</div>
+                            <div>
+                                <h4 style="font-weight: 800;">Larissa Costa</h4>
+                                <span
+                                    style="color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">Influencer
+                                    Food · Rio de Janeiro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: CONTATO -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="contact-card reveal">
+                    <h2 class="section-title">Peça seu <span class="highlight">Momento Premium</span></h2>
+                    <p class="subheadline">Estamos prontos para levar a intensidade da Amazônia até você.</p>
+                    <div class="contact-info">
+                        <div class="info-item"><i data-lucide="map-pin"></i> <span>Av. das Palmeiras, 1000 -
+                                Centro</span></div>
+                        <div class="info-item"><i data-lucide="phone"></i> <span>(11) 99999-9999</span></div>
+                    </div>
+                    <a href="https://wa.me/5511999999999" target="_blank" class="btn btn-primary btn-large">Fazer Pedido
+                        Agora</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo"><span class="logo-text">Açaí<span class="premium">Premium</span></span></div>
+                    <p style="margin-top: 1.5rem; color: var(--text-muted);">Redefinindo a experiência do açaí com
+                        pureza e intensidade em cada colherada.</p>
+                    <div class="social-links" style="margin-top: 2rem;">
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Navegação</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Início</a></li>
+                        <li><a href="#flavors">Sabores</a></li>
+                        <li><a href="#benefits">Diferenciais</a></li>
+                        <li><a href="#testimonials">Feedback</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Horário</h4>
+                    <ul class="footer-links" style="color: var(--text-muted); font-size: 0.9rem;">
+                        <li style="margin-bottom: 0.5rem;">Segunda - Sexta</li>
+                        <li style="color: white; font-weight: 700; margin-bottom: 1.5rem;">10:00 - 22:00</li>
+                        <li style="margin-bottom: 0.5rem;">Sábado - Domingo</li>
+                        <li style="color: white; font-weight: 700;">11:00 - 23:00</li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Newsletter</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1.5rem;">Receba ofertas
+                        exclusivas em primeira mão.</p>
+                    <div style="display: flex; gap: 0.5rem;">
+                        <input type="email" placeholder="E-mail"
+                            style="background: var(--glass-bg); border: 1px solid var(--glass-border); padding: 0.8rem; border-radius: 12px; color: white; width: 100%;">
+                        <button
+                            style="background: var(--accent-color); border: none; padding: 0.8rem; border-radius: 12px; cursor: pointer;"><i
+                                data-lucide="send" style="width: 18px; height: 18px;"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Açaí Premium. Todos os direitos reservados. <span
+                        style="opacity: 0.3; margin-left: 1rem;">DESIGNED FOR EXCELLENCE</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5511999999999" class="floating-wa" target="_blank">
+        <i data-lucide="message-circle"></i>
+        <div class="pulse"></div>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
