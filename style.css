@@ -67,7 +67,7 @@ ul {
     border-radius: 100px;
     font-weight: 800;
     font-size: 1rem;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.02em; /* Espaçamento ajustado para legibilidade */
     cursor: pointer;
     transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
     border: none;
@@ -461,6 +461,12 @@ ul {
     user-select: none;
     -webkit-user-drag: none;
     pointer-events: none;
+    transform: scale(1.15); /* Aumenta sutilmente para igualar o visual do Açaí Fit */
+}
+
+/* O Açaí Fit já tem a imagem mais preenchida, não precisa de scale */
+.carousel-item:nth-child(2) img {
+    transform: scale(1);
 }
 
 @keyframes carouselZoomIn {
@@ -563,12 +569,12 @@ ul {
 }
 
 #currentFlavorDesc {
-    color: var(--accent-color);
-    text-transform: uppercase;
-    letter-spacing: 0.1rem;
-    font-weight: 800;
-    font-size: 0.9rem;
+    color: var(--text-muted); /* Cor mais neutra para facilitar a leitura */
+    letter-spacing: normal; /* Espaçamento normal e agradável para parágrafos */
+    font-weight: 600;
+    font-size: 1rem;
     margin-bottom: 0.5rem;
+    max-width: 500px;
 }
 
 #currentFlavorName {
@@ -814,10 +820,9 @@ ul {
 
     /* Hero */
     .hero-bg-animation {
-        transform: translate(-30%, -50%);
-        /* Desloca para esq. para mostrar o açaí parcialmente */
-        width: 140vw;
-        /* Aumenta largura para compensar o deslocamento */
+        transform: translate(-50%, -50%); /* Mantém centralizado em relação à tela */
+        width: 100vw;
+        background-position: 20% center; /* Ajusta qual parte da imagem aparece no mobile sem vazar bordas */
     }
 
     .headline {
